@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+*{box-sizing:border-box}
+body{
+ font-family:Arial,sans-serif;
+ background:#eef3f9;
+ margin:0;padding:20px;
+}
+.container{
+ max-width:500px;margin:auto;
+ background:white;padding:25px;
+ border-radius:15px;
+ box-shadow:0 4px 15px #0002;
+}
+h2{text-align:center;color:#174a80}
+p{text-align:center;color:#666}
+h3{color:#174a80;border-bottom:1px solid #ddd;padding-bottom:8px}
+label{display:block;margin-top:14px;font-weight:bold}
+input,select{
+ width:100%;padding:12px;
+ margin-top:7px;border:1px solid #ccc;
+ border-radius:7px;font-size:15px;
+}
+button{
+ width:100%;padding:14px;
+ background:#174a80;color:white;
+ border:0;border-radius:8px;
+ font-size:17px;margin-top:22px;
+}
+.small{font-size:12px}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>STUDENT REGISTRATION</h2>
+<p>Student and Family Information Form</p>
+
+<form id="registrationForm" action="https://script.google.com/macros/s/AKfycbyvCg-V9pdO06xbjVU-N7jEnn6AYTBnpvceBRlun5Xu-SkOAHJu2cXFxRESNBpaEUfO7Q/exec" method="POST">
+
+
+<h3>Student Information</h3>
+
+<label>Full Name *</label>
+<input name="fullName" required>
+
+<label>Phone Number *</label>
+<input name="phone" type="tel" required>
+
+<label>Email Address</label>
+<input name="email" type="email">
+
+<label>Age *</label>
+<input name="age" type="number" min="1" max="120" required>
+
+<label>school Name *</label>
+<input name="schoolName" required>
+
+<label>School Level *</label>
+<select name="schoolLevel" required>
+<option value="">Select level</option>
+<option>Grade 9</option>
+<option>Grade 10</option>
+<option>Grade 11</option>
+<option>Grade 12</option>
+<option>University</option>
+<option>Other</option>
+</select>
+
+<h3>Family Information</h3>
+
+<label>Father's Name *</label>
+<input name="fatherName" required>
+
+<label>Mother's Name *</label>
+<input name="motherName" required>
+
+<label>Family Economic Status</label>
+<select name="economicStatus">
+<option value="">Select status</option>
+<option>Low income</option>
+<option>Middle income</option>
+<option>High income</option>
+<option>Prefer not to say</option>
+</select>
+
+<label>mother Occupation / Job</label>
+<input name="motherJob">
+
+<label>father Occupation / Job</label>
+<input name="fatherJob">
+
+<label class="small">
+<input type="checkbox" required style="width:auto">
+ I agree to provide this information for registration purposes.
+</label>
+
+<button type="submit">Submit Registration</button>
+<p id="message"></p>
+</form>
+</div>
+
+</body>
+</html>
