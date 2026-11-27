@@ -1,0 +1,2 @@
+# Student-registratiom
+Student registratio.
